@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <!-- === FAVICON & HEAD === -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARVA. — Arvarizzy Chandrawinata | Developer Portfolio</title>
+  <meta name="description"
+    content="Portofolio Arvarizzy Chandrawinata — Web & Application Developer berbasis di Indonesia." />
+
+  <link rel="icon" type="image/svg+xml" href="./assets projects/gemini-svg (1).svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Hypercar Clear-Coat Sheen Overlay (visible in Dark Mode) -->
+  <div class="carbon-clearcoat" aria-hidden="true"></div>
+
+  <!-- === NAVBAR === -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" aria-label="Main Navigation">
+      <!-- Left: Brand -->
+      <a href="#top" class="brand" aria-label="ARVA Home">
+        <img src="./assets projects/gemini-svg (1).svg" alt="ARVA Logo" class="brand-logo-img" />
+        <span class="brand-text-group">
+          <span class="brand-name">ARVA<span class="brand-dot">.</span></span>
+          <span class="brand-sub">DEVELOPER</span>
+        </span>
+      </a>
+
+      <!-- Center: Floating Pill Menu -->
+      <div class="nav-pill" role="navigation" aria-label="Section Links">
+        <a href="#tentang" class="nav-link active" data-section="tentang" data-i18n="nav.about">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span class="nav-label">Tentang</span>
+        </a>
+        <a href="#riwayat" class="nav-link" data-section="riwayat" data-i18n="nav.history">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span class="nav-label">Riwayat</span>
+        </a>
+        <a href="#teknologi" class="nav-link" data-section="teknologi" data-i18n="nav.tech">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span class="nav-label">Teknologi</span>
+        </a>
+        <a href="#projek" class="nav-link" data-section="projek" data-i18n="nav.projects">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span class="nav-label">Projek Saya</span>
+        </a>
+      </div>
+
+      <!-- Right: Action & Dual Toggles -->
+      <div class="nav-actions">
+        <!-- Language Toggle (ID | EN) -->
+        <div class="lang-toggle" role="group" aria-label="Language Switch">
+          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Theme Toggle (Light / Dark Carbon) -->
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Ganti Tema" title="Light / Dark Mode">
+          <!-- Sun Icon -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#hubungi" class="nav-cta" data-i18n="nav.cta">Hubungi ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- === HERO & LANYARD CARD === -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span class="mono-label" data-i18n="hero.status">TANGERANG, INDONESIA</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            ARVARIZZY<br />
+            <span class="hero-title-outline">CHANDRAWINATA</span>
+          </h1>
+
+          <p class="hero-typewriter" aria-live="polite">
+            <span id="typewriterText"></span><span class="typewriter-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Merancang dan membangun aplikasi web modern yang cepat, presisi, dan nyaman digunakan — dari antarmuka
+            editorial yang bersih hingga sistem operasional real-time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projek" class="btn btn-primary" data-i18n="hero.btnProjects">
+              <span>Lihat Projek Saya</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#hubungi" class="btn btn-secondary" data-i18n="hero.btnContact">
+              <span>Hubungi Sekarang</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="lanyard-stage" id="lanyardStage">
+            <!-- Metallic Anchor Pin / Grommet below Navbar -->
+            <div class="lanyard-pin" id="lanyardPin" aria-hidden="true">
+              <span class="lanyard-pin-core"></span>
+            </div>
+
+            <!-- Dynamic Hanging Lanyard Strap -->
+            <div class="lanyard-strap" id="lanyardStrap" aria-hidden="true">
+              <span class="lanyard-strap-text">ARVA.DEV // DEVELOPER</span>
+            </div>
+
+            <!-- Draggable & 3D Spinnable ID Card Wrapper -->
+            <div class="lanyard-anchor" id="lanyardAnchor">
+              <!-- Metallic Clip Hook SVG -->
+              <div class="lanyard-clip" aria-hidden="true">
+                <svg viewBox="0 0 44 36" fill="none">
+                  <rect x="15" y="1" width="14" height="10" rx="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M18 11v7a4 4 0 0 0 8 0v-7" stroke="currentColor" stroke-width="2" />
+                  <rect x="8" y="20" width="28" height="13" rx="4" fill="currentColor" fill-opacity="0.14"
+                    stroke="currentColor" stroke-width="2" />
+                  <circle cx="22" cy="26.5" r="2.2" fill="#f59e0b" />
+                </svg>
+              </div>
+
+              <div class="lanyard-card" id="lanyardCard" tabindex="0" role="button"
+                aria-label="Interactive Developer ID Card — Drag, swipe, or tap to flip">
+                <!-- Front Face (3:4 Portrait Photo) -->
+                <div class="lanyard-face lanyard-front">
+                  <div class="lanyard-top-row">
+                    <span class="lanyard-pass-label mono-label">DEV PASS // 2026</span>
+                    <button type="button" class="lanyard-flip-btn" data-flip-trigger aria-label="Balik Kartu">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                        <path d="M21 3v5h-5"></path>
+                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                        <path d="M8 16H3v5"></path>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="lanyard-photo-wrap">
+                    <img src="./saya.jpeg" alt="Arvarizzy Chandrawinata" class="lanyard-photo" />
+                  </div>
+
+                  <div class="lanyard-identity">
+                    <h2 class="lanyard-name">ARVARIZZY CHANDRAWINATA</h2>
+                    <p class="lanyard-role" data-i18n="hero.badgeRole">Frontend Web Developer</p>
+                  </div>
+
+                  <div class="lanyard-footer">
+                    <span class="lanyard-hint mono-label" data-i18n="lanyard.hint">DRAG / FLIP</span>
+                    <span class="lanyard-loc">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                      </svg>
+                      <span class="mono-label">TANGERANG</span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Back Face (Minimalist Studio Pass) -->
+                <div class="lanyard-face lanyard-back">
+                  <div class="lanyard-top-row">
+                    <div class="lanyard-back-brand">
+                      <img src="./assets projects/gemini-svg (1).svg" alt="ARVA Logo" class="lanyard-back-logo" />
+                      <div class="lanyard-back-brand-text">
+                        <span class="lanyard-back-title">ARVA.DEV</span>
+                      </div>
+                    </div>
+                    <button type="button" class="lanyard-flip-btn" data-flip-trigger aria-label="Balik Kartu">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                        <path d="M21 3v5h-5"></path>
+                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                        <path d="M8 16H3v5"></path>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="lanyard-back-content">
+                    <div class="lanyard-spec-group">
+                      <span class="mono-label lanyard-back-eyebrow" data-i18n="lanyard.specLabel">SPECIALIZATION</span>
+                      <p class="lanyard-spec-title">Frontend &amp; UI Engineering</p>
+                    </div>
+
+                    <div class="lanyard-back-links">
+                      <a href="https://mail.google.com/mail/?view=cm&to=arvarizzygg@gmail.com" target="_blank"
+                        rel="noopener noreferrer" class="lanyard-link-row">
+                        <span class="mono-label">EMAIL</span>
+                        <span class="lanyard-link">arvarizzygg@gmail.com ↗</span>
+                      </a>
+                      <a href="https://github.com/arvabizzy" target="_blank" rel="noopener noreferrer"
+                        class="lanyard-link-row">
+                        <span class="mono-label">GITHUB</span>
+                        <span class="lanyard-link">github.com/arvabizzy ↗</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="lanyard-barcode" aria-hidden="true">
+                    <svg viewBox="0 0 220 22" fill="currentColor">
+                      <rect x="0" y="2" width="3" height="18" />
+                      <rect x="6" y="2" width="1.5" height="18" />
+                      <rect x="11" y="2" width="4" height="18" />
+                      <rect x="18" y="2" width="2" height="18" />
+                      <rect x="24" y="2" width="1.5" height="18" />
+                      <rect x="29" y="2" width="5" height="18" />
+                      <rect x="38" y="2" width="2" height="18" />
+                      <rect x="44" y="2" width="3" height="18" />
+                      <rect x="51" y="2" width="1.5" height="18" />
+                      <rect x="56" y="2" width="4" height="18" />
+                      <rect x="64" y="2" width="2" height="18" />
+                      <rect x="70" y="2" width="3.5" height="18" />
+                      <rect x="77" y="2" width="1.5" height="18" />
+                      <rect x="83" y="2" width="2.5" height="18" />
+                      <rect x="90" y="2" width="4.5" height="18" />
+                      <rect x="98" y="2" width="1.5" height="18" />
+                      <rect x="104" y="2" width="3" height="18" />
+                      <rect x="111" y="2" width="2" height="18" />
+                      <rect x="117" y="2" width="5" height="18" />
+                      <rect x="126" y="2" width="1.5" height="18" />
+                      <rect x="132" y="2" width="3" height="18" />
+                      <rect x="139" y="2" width="2" height="18" />
+                      <rect x="145" y="2" width="4" height="18" />
+                      <rect x="153" y="2" width="1.5" height="18" />
+                      <rect x="159" y="2" width="3" height="18" />
+                      <rect x="166" y="2" width="2.5" height="18" />
+                      <rect x="173" y="2" width="4.5" height="18" />
+                      <rect x="182" y="2" width="1.5" height="18" />
+                      <rect x="188" y="2" width="3" height="18" />
+                      <rect x="195" y="2" width="2" height="18" />
+                      <rect x="201" y="2" width="5" height="18" />
+                      <rect x="210" y="2" width="2" height="18" />
+                      <rect x="216" y="2" width="4" height="18" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === TENTANG SAYA === -->
+    <section id="tentang" class="section container" aria-labelledby="about-heading">
+      <div class="section-header">
+        <span class="section-eyebrow mono-label" data-i18n="about.eyebrow">01 / TENTANG SAYA</span>
+        <h2 id="about-heading" class="section-title" data-i18n="about.title">Membangun solusi digital dengan presisi
+          desain dan keandalan kode.</h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-main">
+          <blockquote class="editorial-quote">
+            <p data-i18n="about.quote">
+              "Kode yang baik bekerja tanpa terasa; desain yang baik membuat pengguna tahu ke mana harus melangkah pada
+              pandangan pertama."
+            </p>
+          </blockquote>
+
+          <p class="about-text" data-i18n="about.p1">
+            Halo! Saya Arvarizzy Chandrawinata, seorang developer yang antusias mengembangkan aplikasi web modern yang cepat, elegan, dan fungsional. Berfokus pada antarmuka visual yang intuitif, arsitektur kode yang terstruktur, serta desain responsif yang memastikan tampilan web selalu rapi dan proporsional di semua ukuran perangkat — mulai dari smartphone hingga desktop.
+          </p>
+          <p class="about-text" data-i18n="about.p2">
+            Mulai dari merancang pengalaman desktop-style di browser hingga mengoptimalkan alur kasir dan generator
+            undangan digital otomatis, saya terbiasa menangani siklus pengembangan secara menyeluruh — dari konsep,
+            UI/UX, hingga deployment.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <article class="info-card">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="info-card-label mono-label" data-i18n="about.card1Label">FOKUS PENGEMBANGAN</h3>
+              <p class="info-card-value" data-i18n="about.card1Val">Frontend Web, UI Engineering &amp; Sistem POS</p>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3 class="info-card-label mono-label" data-i18n="about.card2Label">STACK UTAMA</h3>
+              <p class="info-card-value" data-i18n="about.card2Val">React, TypeScript, Laravel &amp; MySQL</p>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3 class="info-card-label mono-label" data-i18n="about.card3Label">DOMISILI</h3>
+              <p class="info-card-value" data-i18n="about.card3Val">Tangerang, Indonesia</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Core Principles (3-Column Grid) -->
+      <div class="principles-block">
+        <span class="principles-label mono-label" data-i18n="about.principlesLabel">CORE PRINCIPLES</span>
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="principle-title" data-i18n="about.pr1Title">Performance First</h3>
+            <p class="principle-desc" data-i18n="about.pr1Desc">
+              Kode yang optimal, struktur rapi, dan waktu muat halaman yang secepat kilat.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="principle-title" data-i18n="about.pr2Title">Maintainable Code</h3>
+            <p class="principle-desc" data-i18n="about.pr2Desc">
+              Standar penulisan modular yang mudah dipahami, dirawat, dan dikembangkan.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="14" height="10" rx="2"></rect>
+                <rect x="14" y="10" width="8" height="12" rx="2"></rect>
+                <path d="M6 18h4"></path>
+              </svg>
+            </div>
+            <h3 class="principle-title" data-i18n="about.pr3Title">Multi-Device Responsive</h3>
+            <p class="principle-desc" data-i18n="about.pr3Desc">
+              Tampilan adaptif yang dirancang presisi agar selalu rapi dan nyaman di semua perangkat.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- === RIWAYAT PENGALAMAN & PENDIDIKAN === -->
+    <section id="riwayat" class="section history-section container" aria-labelledby="history-heading">
+      <div class="history-dot-grid" aria-hidden="true"></div>
+
+      <div class="section-header history-header">
+        <span class="section-eyebrow mono-label" data-i18n="history.eyebrow">02 / RIWAYAT</span>
+        <h2 id="history-heading" class="section-title history-title" data-i18n="history.title">PENGALAMAN DAN
+          PENDIDIKAN.</h2>
+      </div>
+
+      <div class="history-grid">
+        <!-- Kolom Kiri: Pengalaman Kerja -->
+        <div class="history-col">
+          <h3 class="history-col-title mono-label" data-i18n="history.workTitle">PENGALAMAN KERJA</h3>
+          <div class="timeline-list">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <span class="timeline-period mono-label" data-i18n="history.workPeriod">2026 - SEKARANG</span>
+                <h4 class="timeline-role" data-i18n="history.workRole">FRONTEND DEVELOPER (PKL / INTERNSHIP)</h4>
+                <p class="timeline-org">PT Golan Digital Kreatif</p>
+                <p class="timeline-desc" data-i18n="history.workDesc">
+                  Menjalani praktik kerja lapangan (PKL) sebagai Frontend Developer dengan merancang desain antarmuka undangan pernikahan digital di Figma dan mengimplementasikannya menjadi halaman web interaktif. Selain itu, mengembangkan aplikasi web berbasis dynamic templating menggunakan Next.js dan Go yang mengubah input data klien menjadi tautan undangan otomatis lengkap dengan fitur kustomisasi nama tamu.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Pendidikan -->
+        <div class="history-col">
+          <h3 class="history-col-title mono-label" data-i18n="history.eduTitle">PENDIDIKAN</h3>
+          <div class="timeline-list">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <span class="timeline-period mono-label" data-i18n="history.eduPeriod">2024 - SEKARANG</span>
+                <h4 class="timeline-role" data-i18n="history.eduMajor">REKAYASA PERANGKAT LUNAK</h4>
+                <p class="timeline-org">SMK Negeri 4 Tanerang</p>
+                <p class="timeline-desc">
+                  Akademik utama berfokus pada pemrograman web bagian Front End Developer.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === TEKNOLOGI === -->
+    <section id="teknologi" class="section container" aria-labelledby="tech-heading">
+      <div class="section-header section-header-row">
+        <div>
+          <span class="section-eyebrow mono-label" data-i18n="tech.eyebrow">03 / TEKNOLOGI</span>
+          <h2 id="tech-heading" class="section-title" data-i18n="tech.title">Perangkat &amp; Stack Pilihan</h2>
+          <p class="section-subtitle" data-i18n="tech.subtitle">
+            Fokus utama pada pengembangan Frontend &amp; antarmuka responsif, didukung pengalaman menggunakan teknologi Backend, Database, dan Tools untuk membangun aplikasi secara utuh.
+          </p>
+        </div>
+
+        <div class="tech-filters" role="tablist" aria-label="Filter Teknologi">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true"
+            data-i18n="tech.filterAll">Semua</button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false"
+            data-i18n="tech.filterFrontend">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false"
+            data-i18n="tech.filterBackend">Backend &amp; Database</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false"
+            data-i18n="tech.filterTools">Tools</button>
+        </div>
+      </div>
+
+      <div class="tech-grid" id="techGrid">
+        <!-- HTML / CSS -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"></path>
+              <path d="M8 8h8l-.5 4H9l.3 3.5L12 16.5l2.7-1 .2-2"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">HTML &amp; CSS</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- JavaScript -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M10 11v5a2 2 0 0 1-2 2H7"></path>
+              <path
+                d="M14 16.5c.5.5 1.2.8 2 .8 1.2 0 2-.7 2-1.6 0-1-.8-1.4-2-1.8-1.1-.4-1.8-.8-1.8-1.7 0-.9.8-1.5 1.8-1.5.8 0 1.4.3 1.8.7">
+              </path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">JavaScript</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- TypeScript -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M7 11h5"></path>
+              <path d="M9.5 11v7"></path>
+              <path
+                d="M14 16.8c.5.5 1.1.7 1.8.7 1 0 1.7-.5 1.7-1.4 0-.8-.6-1.2-1.7-1.6-1-.3-1.6-.7-1.6-1.5 0-.8.7-1.4 1.6-1.4.7 0 1.2.2 1.6.6">
+              </path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">TypeScript</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- React -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="2"></circle>
+              <ellipse cx="12" cy="12" rx="10" ry="4"></ellipse>
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">React</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- Next.js -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9 15.5V8.5l7.5 9.5"></path>
+              <path d="M15 8.5v4"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Next.js</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- Tailwind CSS -->
+        <article class="tech-card" data-category="frontend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M6 10c1-3 3.5-4.5 6-3 1.8 1.1 2.4 2.8 4.2 3.3 1.5.4 3-.2 3.8-1.8-1 3-3.5 4.5-6 3-1.8-1.1-2.4-2.8-4.2-3.3-1.5-.4-3 .2-3.8 1.8Z">
+              </path>
+              <path
+                d="M4 16c1-3 3.5-4.5 6-3 1.8 1.1 2.4 2.8 4.2 3.3 1.5.4 3-.2 3.8-1.8-1 3-3.5 4.5-6 3-1.8-1.1-2.4-2.8-4.2-3.3-1.5-.4-3 .2-3.8 1.8Z">
+              </path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Tailwind CSS</h3>
+            <span class="tech-cat mono-label">Frontend</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- Figma -->
+        <article class="tech-card" data-category="tools">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M9 3h3v6H9a3 3 0 0 1 0-6Z"></path>
+              <path d="M12 3h3a3 3 0 0 1 0 6h-3V3Z"></path>
+              <path d="M9 9h3v6H9a3 3 0 0 1 0-6Z"></path>
+              <circle cx="15" cy="12" r="3"></circle>
+              <path d="M9 15h3v3a3 3 0 1 1-3-3Z"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Figma</h3>
+            <span class="tech-cat mono-label">UI Design</span>
+          </div>
+          <span class="tech-badge tech-badge-primary mono-label" data-i18n="tech.badgePrimary">UTAMA</span>
+        </article>
+
+        <!-- Go -->
+        <article class="tech-card" data-category="backend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M10.5 9.5a4 4 0 1 0 0 5h1.5v-2.2h-2"></path>
+              <circle cx="17" cy="12" r="3.2"></circle>
+              <path d="M3 10h2.5"></path>
+              <path d="M2 12.5h3"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Go</h3>
+            <span class="tech-cat mono-label">Backend</span>
+          </div>
+          <span class="tech-badge tech-badge-supporting mono-label" data-i18n="tech.badgeSupporting">PENDUKUNG</span>
+        </article>
+
+        <!-- PHP -->
+        <article class="tech-card" data-category="backend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <ellipse cx="12" cy="12" rx="10" ry="6"></ellipse>
+              <path d="M7 14v-4h1.5a1.5 1.5 0 0 1 0 3H7"></path>
+              <path d="M12 10v4"></path>
+              <path d="M15.5 14v-4H17a1.5 1.5 0 0 1 0 3h-1.5"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">PHP</h3>
+            <span class="tech-cat mono-label">Backend</span>
+          </div>
+          <span class="tech-badge tech-badge-supporting mono-label" data-i18n="tech.badgeSupporting">PENDUKUNG</span>
+        </article>
+
+        <!-- Laravel -->
+        <article class="tech-card" data-category="backend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M4 7l4-2.5L12 7v5l-4 2.5L4 12V7z"></path>
+              <path d="M12 12l4-2.5L20 12v5l-4 2.5-4-2.5V12z"></path>
+              <path d="M8 14.5l4 2.5"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Laravel</h3>
+            <span class="tech-cat mono-label">Backend</span>
+          </div>
+          <span class="tech-badge tech-badge-supporting mono-label" data-i18n="tech.badgeSupporting">PENDUKUNG</span>
+        </article>
+
+        <!-- MySQL -->
+        <article class="tech-card" data-category="backend">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+              <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+              <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">MySQL</h3>
+            <span class="tech-cat mono-label">Database</span>
+          </div>
+          <span class="tech-badge tech-badge-supporting mono-label" data-i18n="tech.badgeSupporting">PENDUKUNG</span>
+        </article>
+
+        <!-- Git & GitHub -->
+        <article class="tech-card" data-category="tools">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="6" cy="6" r="2.5"></circle>
+              <circle cx="18" cy="6" r="2.5"></circle>
+              <circle cx="6" cy="18" r="2.5"></circle>
+              <path d="M6 8.5v7"></path>
+              <path d="M18 8.5c0 4-6 3.5-6 7.5"></path>
+            </svg>
+          </div>
+          <div class="tech-info">
+            <h3 class="tech-name">Git &amp; GitHub</h3>
+            <span class="tech-cat mono-label">Tools</span>
+          </div>
+          <span class="tech-badge tech-badge-supporting mono-label" data-i18n="tech.badgeSupporting">PENDUKUNG</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- === CAROUSEL PROJEK === -->
+    <section id="projek" class="section container" aria-labelledby="projects-heading">
+      <div class="section-header section-header-row">
+        <div>
+          <span class="section-eyebrow mono-label" data-i18n="projects.eyebrow">04 / PROJEK SAYA</span>
+          <h2 id="projects-heading" class="section-title" data-i18n="projects.title">Karya Terpilih</h2>
+        </div>
+        <div class="carousel-controls-bar">
+          <p class="section-hint mono-label" data-i18n="projects.hint">Geser atau klik kartu depan untuk detail</p>
+          <div class="carousel-nav">
+            <button type="button" id="carouselPrev" class="carousel-btn" aria-label="Projek Sebelumnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </button>
+            <button type="button" id="carouselNext" class="carousel-btn" aria-label="Projek Berikutnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-scene" id="carouselScene">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Project 1: HotNoodle POS -->
+          <article class="project-card" tabindex="0" role="button" data-project="hotnoodle" data-index="0"
+            aria-label="Detail HotNoodle POS">
+            <div class="project-preview">
+              <img src="./assets projects/miepedas.png" alt="Preview HotNoodle POS" class="project-preview-img"
+                loading="lazy" />
+              <span class="project-open-pill mono-label" data-i18n="projects.openPill">↗ OPEN PROJECT</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-tag mono-label" data-i18n="projects.p1.tag">WEB POS SYSTEM</span>
+              <span class="project-year mono-label">2025</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">HotNoodle POS</h3>
+              <p class="project-desc" data-i18n="projects.p1.desc">
+                Aplikasi Point of Sale berbasis web untuk operasional harian gerai mie pedas — mendukung peran Admin
+                &amp; Kasir, level pedas tak terbatas, manajemen stok real-time, dan cetak struk.
+              </p>
+            </div>
+            <div class="project-stack">
+              <span class="stack-chip">Laravel</span>
+              <span class="stack-chip">MySQL</span>
+              <span class="stack-chip">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Digital Invitation Generator -->
+          <article class="project-card" tabindex="0" role="button" data-project="invitation" data-index="1"
+            aria-label="Detail Digital Invitation Generator">
+            <div class="project-preview">
+              <img src="./assets projects/golaninvited.png" alt="Preview Digital Invitation Generator"
+                class="project-preview-img" loading="lazy" />
+              <span class="project-open-pill mono-label" data-i18n="projects.openPill">↗ OPEN PROJECT</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-tag mono-label" data-i18n="projects.p2.tag">AUTOMATION &amp; WEB APP</span>
+              <span class="project-year mono-label">2025</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">Digital Invitation Generator</h3>
+              <p class="project-desc" data-i18n="projects.p2.desc">
+                Aplikasi pembuat undangan digital berbasis web dengan dynamic form templating langsung dari pesanan
+                WhatsApp serta generator tautan tamu otomatis.
+              </p>
+            </div>
+            <div class="project-stack">
+              <span class="stack-chip">React</span>
+              <span class="stack-chip">Tailwind CSS</span>
+              <span class="stack-chip">Template Engine</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="carousel-dots" id="carouselDots" aria-label="Indikator Carousel Projek">
+        <button type="button" class="carousel-dot active" data-slide="0" aria-label="Projek 1"></button>
+        <button type="button" class="carousel-dot" data-slide="1" aria-label="Projek 2"></button>
+      </div>
+    </section>
+
+    <!-- === KONTAK & PESAWAT KERTAS === -->
+    <section id="hubungi" class="section container" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <span class="section-eyebrow mono-label" data-i18n="contact.eyebrow">05 / HUBUNGI SAYA</span>
+        <h2 id="contact-heading" class="section-title" data-i18n="contact.title">Mari Berdiskusi &amp; Berkolaborasi
+        </h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Cards -->
+        <div class="contact-info-list">
+          <!-- Gmail -->
+          <a href="https://mail.google.com/mail/?view=cm&to=arvarizzygg@gmail.com" target="_blank"
+            rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <span class="mono-label contact-card-label">EMAIL (GMAIL)</span>
+              <span class="contact-card-value">arvarizzygg@gmail.com</span>
+            </div>
+            <span class="contact-ext" aria-hidden="true">↗</span>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/arvabizzy" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                </path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <span class="mono-label contact-card-label">GITHUB</span>
+              <span class="contact-card-value">github.com/arvabizzy</span>
+            </div>
+            <span class="contact-ext" aria-hidden="true">↗</span>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/6281211739840" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+                <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <span class="mono-label contact-card-label">WHATSAPP</span>
+              <span class="contact-card-value" data-i18n="contact.waVal">+62 812-1173-9840</span>
+            </div>
+            <span class="contact-ext" aria-hidden="true">↗</span>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/arzz_krz?avpt=ZDh4eHBxYnlybWV6" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <span class="mono-label contact-card-label">INSTAGRAM</span>
+              <span class="contact-card-value">@arzz_krz</span>
+            </div>
+            <span class="contact-ext" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Contact Form with Paper Airplane Animation -->
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName" class="form-label mono-label" data-i18n="contact.nameLabel">NAMA LENGKAP</label>
+              <input type="text" id="senderName" name="name" class="form-input" placeholder="Arvarizzy" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" class="form-label mono-label" data-i18n="contact.emailLabel">ALAMAT EMAIL</label>
+              <input type="email" id="senderEmail" name="email" class="form-input" placeholder="nama@email.com"
+                required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage" class="form-label mono-label" data-i18n="contact.msgLabel">PESAN</label>
+            <textarea id="senderMessage" name="message" rows="4" class="form-input form-textarea"
+              placeholder="Ceritakan kebutuhan projek atau kolaborasi Anda..." required></textarea>
+          </div>
+
+          <div class="form-footer">
+            <div class="send-btn-stage">
+              <!-- Curved Dashed Flight Trail SVG -->
+              <svg class="flight-trail" viewBox="0 0 180 90" fill="none" aria-hidden="true">
+                <path class="flight-trail-path" d="M 16 74 Q 72 68 112 36 T 168 10" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6" />
+              </svg>
+
+              <button type="submit" id="sendBtn" class="btn btn-primary btn-send">
+                <span class="btn-send-text" data-i18n="contact.sendBtn">Kirim Pesan</span>
+                <!-- Paper Airplane Icon -->
+                <svg class="icon-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+                <!-- Checkmark Icon (for Sent state) -->
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- === FOOTER === -->
+  <footer class="footer container">
+    <div class="footer-top">
+      <a href="#top" class="brand" aria-label="ARVA Top">
+        <img src="./assets projects/gemini-svg (1).svg" alt="ARVA Logo" class="brand-logo-img" />
+        <span class="brand-text-group">
+          <span class="brand-name">ARVA<span class="brand-dot">.</span></span>
+          <span class="brand-sub">DEVELOPER</span>
+        </span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#tentang" data-i18n="nav.about">Tentang</a>
+        <a href="#teknologi" data-i18n="nav.tech">Teknologi</a>
+        <a href="#projek" data-i18n="nav.projects">Projek Saya</a>
+        <a href="#hubungi" data-i18n="footer.contact">Hubungi</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://github.com/arvabizzy" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+            </path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&to=arvarizzygg@gmail.com" target="_blank"
+          rel="noopener noreferrer" aria-label="Gmail" title="Gmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+        <a href="https://wa.me/6281211739840" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+          title="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+            <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/arzz_krz?avpt=ZDh4eHBxYnlybWV6" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+          title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright mono-label">© 2026 ARVARIZZY CHANDRAWINATA</p>
+      <a href="#top" class="back-to-top mono-label" data-i18n="footer.backToTop">Kembali ke Atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- === MODAL DETAIL PROJEK === -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span id="modalTag" class="mono-label modal-tag"></span>
+        <button type="button" id="modalClose" class="modal-close" aria-label="Tutup Modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-section">
+        <h4 class="mono-label modal-subtitle" data-i18n="modal.featuresTitle">FITUR UTAMA</h4>
+        <ul id="modalFeatures" class="modal-features"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 class="mono-label modal-subtitle" data-i18n="modal.stackTitle">TEKNOLOGI</h4>
+        <div id="modalStack" class="project-stack"></div>
+      </div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- === CUSTOM CURSOR DOT === -->
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

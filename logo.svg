@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0f1116" />
+  <rect x="3" y="3" width="122" height="122" rx="25" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" />
+  <!-- Sharp Aerodynamic Monogram: ar.zy -->
+  <path d="M22 80 L35 46 L46 46 L52 80 L43 80 L41.5 71 L31 71 L28.5 80 Z M33.2 64 L40.2 64 L38.6 54 Z" fill="#f8fafc" />
+  <path d="M55 56 L66 56 L65 61 C67.5 57.2 71 55.5 75.5 55.5 L73.5 64 C68.5 63.8 64.5 66 63.2 71.5 L61 80 L52 80 Z" fill="#f8fafc" />
+  <circle cx="77" cy="76" r="4.5" fill="#f59e0b" />
+  <path d="M84 56 L106 56 L93.5 73.5 L104.5 73.5 L102.5 80 L80.5 80 L93 62.5 L82.5 62.5 Z" fill="#f8fafc" />
+  <path d="M24 89 L104 89" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.85" />
+</svg>
